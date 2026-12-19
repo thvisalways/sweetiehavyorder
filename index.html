@@ -322,7 +322,7 @@
       menuCount.textContent = items.length + " เมนู";
       grid.innerHTML = items.map(m => `
         <article class="card">
-          <div class="card-img">${m.img ? `<img src="images/${m.img}" alt="${m.name}" loading="lazy" onerror="this.remove()">` : ""}</div>
+          <div class="card-img">${m.img ? `<img src="${m.img}" alt="${m.name}" loading="lazy" onerror="this.remove()">` : ""}</div>
           <div class="card-body">
             <div class="card-top"><h3>${m.name}</h3><span class="tag">${m.tag}</span></div>
             <p class="desc">${m.desc}</p>
